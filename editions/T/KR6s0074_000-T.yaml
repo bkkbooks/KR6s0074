@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6s0074/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 老子化胡經
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T54/T54n2139.xml
+    old_id: T54n2139
+hash: sha256:7fca48ebd0703e2cf49d2e83e755b9ef7b0d11c3dd224ccb10285f5a6abcca9e

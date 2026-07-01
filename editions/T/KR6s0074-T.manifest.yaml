@@ -1,0 +1,110 @@
+canonical_identifier: bkk:krp/KR6s0074/T/v1
+canonical_location: https://kanripo.org/bkk/KR6s0074/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 老子化胡經
+  identifiers:
+    krp: KR6s0074
+    cbeta: T54n2139
+    cbeta_old_id: T54n2139
+    authorityid: CA0001935
+    json_key: T2139
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T54/T54n2139.xml
+    old_id: T54n2139
+  edition:
+    short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6s0074_000-T.yaml, hash: 'sha256:7fca48ebd0703e2cf49d2e83e755b9ef7b0d11c3dd224ccb10285f5a6abcca9e'}
+  - {seq: 1, filename: KR6s0074_001-T.yaml, hash: 'sha256:a40debbe9f72cac5b6dcf5436415af7a4d5a65accec9901da0db5a87197ee934'}
+  - {seq: 10, filename: KR6s0074_010-T.yaml, hash: 'sha256:968eadcdfae41a7d44d54a4306a1a80e40c243540e2ade9a1160ad87c3c383ca'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6s0074_000-T.markers.yaml, hash: 'sha256:3561c254d553ec2f95fe0c63d299dd8dcff85330f15fdf0064ec51cb75345b64'}
+  - {seq: 1, role: markers, filename: assets/KR6s0074_001-T.markers.yaml, hash: 'sha256:c467c67105f6c927a061f5912462acea2361582d3a8302d74d04150e2d0fc8fd'}
+  - {seq: 10, role: markers, filename: assets/KR6s0074_010-T.markers.yaml, hash: 'sha256:cf821097387fc22daa7e1630df5a38dadc2dced58b1461ed673c4bdbe52fafb0'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6s0074_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 1911
+  label: 老子化胡經
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6s0074_T_001-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 1 卷第一
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6s0074_T_001-mulu-2
+    span:
+    - body
+    - 123
+    - 123
+  label: 老子西昇化胡經序說
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6s0074_T_010-juan-start
+    span:
+    - body
+    - 0
+    - 3771
+  label: 老子化胡經玄□卷第十
+  type: juan
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6s0074_T_010-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 10 卷第十
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6s0074_T_010-mulu-2
+    span:
+    - body
+    - 938
+    - 938
+  label: 尹喜哀歎五首
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6s0074_T_010-mulu-3
+    span:
+    - body
+    - 1418
+    - 1418
+  label: 太上皇老君哀歌七首
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6s0074_T_010-mulu-4
+    span:
+    - body
+    - 2165
+    - 2165
+  label: 老君十六變詞
+  type: mulu
+  level: 1
+hash: sha256:0a530e099241fb10b485696d2d377332a74ad6920205ddbf67fb9632e1527d9a
